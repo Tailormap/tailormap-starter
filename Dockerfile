@@ -12,6 +12,7 @@ WORKDIR /app
 COPY ./package.json /app
 COPY ./package-lock.json /app
 
+RUN printf '%s\n' "$APPEND_NPMRC" >> .npmrc
 RUN npm install --no-audit --no-fund
 
 COPY . /app
