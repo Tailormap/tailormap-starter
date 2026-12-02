@@ -53,7 +53,7 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "assets",
+                "input": "node_modules/@tailormap-viewer/core/assets/root",
                 "output": "."
               },
               { "glob": "version.json", "input": "generated", "output": "." },
@@ -205,14 +205,6 @@
               "projects/app/**/*.ts",
               "projects/app/**/*.html"
             ]
-          }
-        },
-        "test": {
-          "builder": "@angular/build:unit-test",
-          "options": {
-            "setupFiles": ["test-setup.ts"],
-            "runnerConfig": true,
-            "outputFile": "junit/app/junit.xml"
           }
         }
       }

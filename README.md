@@ -22,8 +22,18 @@ for source maps secured with HTTP Basic authentication.
 
 ## Keeping in sync
 
-You can keep in sync by following new releases of the NPM packages of the Angular frontend, using [dependabot](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/about-dependabot-version-updates)
-for example. To keep up-to-date with the Tailormap API, change the version of the tailormap-api docker base image. The default Tailormap API
+The Angular workspace setup (tsconfig, ESLint and Vitest config) comes from the `@tailormap-viewer/setup` package. To upgrade to a new
+Tailormap release, run:
+
+```shell
+npm run upgrade-tailormap                    # latest release
+npm run upgrade-tailormap -- 12.11.0-rc.1    # a specific version
+```
+
+This installs that version of the package and runs its `tm-upgrade`, which sets the versions of the Tailormap packages and the
+dependencies they need in `package.json` (recorded in `tm-project.json`), then runs `npm install`.
+
+Don't change the versions of these dependencies by hand (or with dependabot), `tm-upgrade` would undo it. To keep up-to-date with the Tailormap API, change the version of the tailormap-api docker base image. The default Tailormap API
 version in the Dockerfile is set to 'snapshot', which is updated on each commit to the main branch. You may want to set this to a released
 version and use something like [Renovate](https://www.mend.io/renovate/) to keep up-to-date with new releases.
 
