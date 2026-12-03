@@ -138,7 +138,8 @@ For the logo example, the steps are:
    }
    ```
 
-   The schema lists the other options: icons (`assets/icons`), styles and translations. Copy `schematics/collection.json` and
+   The schema lists the other options: icons (`assets/icons`), styles, translations and `allowedCommonJsDependencies`
+   (CommonJS dependencies of the library, so apps don't get a build warning for them). Copy `schematics/collection.json` and
    `schematics/ng-add/schema.json` from the planmonitor-wonen library: its `ng-add` is the generic one from `@tailormap-viewer/core`.
 
 `npm run test`, `npm run lint` and `npm run build` now also cover the library. Publish it with `npx tm-publish-library --library=logo-on-map`
