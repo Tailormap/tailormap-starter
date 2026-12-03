@@ -59,6 +59,11 @@
               { "glob": "version.json", "input": "generated", "output": "." },
               {
                 "glob": "**/*",
+                "input": "projects/app/src/assets",
+                "output": "assets"
+              },
+              {
+                "glob": "**/*",
                 "input": "node_modules/@tailormap-viewer/core/assets/icons",
                 "output": "icons"
               },
