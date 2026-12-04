@@ -13,7 +13,7 @@ interface LocationServerResponse {
 const LOCATION_URL = 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Atoomweg%2050%203542AB%20Utrecht&rows=1&fl=centroide_ll';
 
 /**
- * Shows the B3Partners logo on the map, on the location of the B3Partners office. The logo is drawn by the map in a vector layer, so it
+ * Shows a B3P marker on the map, on the location of the B3Partners office. The marker is drawn by the map in a vector layer, so it
  * moves along with the map while panning and zooming. This component has no HTML of its own: it only adds the layer while it is shown.
  */
 @Component({

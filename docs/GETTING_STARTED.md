@@ -26,7 +26,7 @@ bootstrapApplication(TailormapRootComponent, {
 ```
 
 Now run the application using `npm run start` (restart it if it was running, for the new asset) and visit `http://localhost:4200` in
-your browser. If everything went as planned you should see the Tailormap viewer with the B3Partners logo on the location of the
+your browser. If everything went as planned you should see the Tailormap viewer with a B3P marker on the location of the
 B3Partners office, moving along with the map while you pan and zoom. Use a wide enough browser window: in the mobile layout (small
 screens) the viewer has no `map` area, so components registered there aren't shown. `npm run test` runs the test of the component.
 

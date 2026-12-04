@@ -31,7 +31,8 @@ npm run upgrade-tailormap -- 12.11.0-rc.1    # a specific version
 ```
 
 This installs that version of the package and runs its `tm-upgrade`, which sets the versions of the Tailormap packages and the
-dependencies they need in `package.json` (recorded in `tm-project.json`), then runs `npm install`.
+dependencies they need in `package.json` (recorded in `tm-project.json`), then runs `npm update`: that installs them
+and also updates the other packages in `package-lock.json` within their version ranges.
 
 Don't change the versions of these dependencies by hand (or with dependabot), `tm-upgrade` would undo it. To keep up-to-date with the Tailormap API, change the version of the tailormap-api docker base image. The default Tailormap API
 version in the Dockerfile is set to 'snapshot', which is updated on each commit to the main branch. You may want to set this to a released
