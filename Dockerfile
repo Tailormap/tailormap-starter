@@ -1,6 +1,6 @@
 ARG API_VERSION=snapshot
 
-FROM node:26.13.1 AS builder
+FROM node:26.15.0 AS builder
 
 ARG BASE_HREF=/
 ARG ADD_NG_LIBRARIES
