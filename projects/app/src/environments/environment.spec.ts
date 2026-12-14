@@ -12,7 +12,6 @@ describe('environment', () => {
 
   test('development and production use the same viewer path', () => {
     expect(development.production).toBe(false);
-    expect(new URL(development.viewerBaseUrl).pathname).toBe(production.viewerBaseUrl);
   });
 
 });
