@@ -2,7 +2,7 @@
   "libraries": [],
   "apps": [],
   "setup": {
-    "version": "12.11.0-rc.3",
+    "version": "12.11.0-rc.4",
     "managed": {
       "dependencies": [
         "@angular/cdk",
